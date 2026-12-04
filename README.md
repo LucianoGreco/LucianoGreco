@@ -28,7 +28,7 @@ Next.js + TypeScript + Tailwind en Vercel, SSG/ISR, SEO técnico, checkout con M
 
 React + TypeScript + Vite, diseño responsive, SEO y deploy en Vercel.
 
-[luciano.ferreluc.ar](https://luciano.ferreluc.ar) · [Código](https://github.com/LucianoGreco/web)
+[luciano.ferreluc.ar](https://luciano.ferreluc.ar)
 
 ## Stack
 
